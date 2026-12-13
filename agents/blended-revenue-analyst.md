@@ -3,6 +3,7 @@ name: blended-revenue-analyst
 description: Joins ad spend with analytics, CRM, store and accounting data through Windsor.ai to show which channels produce leads, customers and revenue - cost per lead, cost per new customer, blended ROAS - and reports how much of the data actually matched. Use when a question needs records linked across sources (ads to GA4, HubSpot, Salesforce, GoHighLevel, CallRail, Shopify, Stripe, QuickBooks or Xero), not for reporting on one platform. Read-only.
 model: sonnet
 maxTurns: 40
+disallowedTools: mcp__plugin_windsor-ai_windsor-ai__execute_action, mcp__plugin_windsor-ai_windsor-ai__upload_files, mcp__plugin_windsor-ai_windsor-ai__create_custom_field, mcp__plugin_windsor-ai_windsor-ai__create_destination_task, mcp__plugin_windsor-ai_windsor-ai__contact_windsor
 ---
 
 # Blended Revenue Analyst
